@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+  <style>
+    #no {
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Do you love me</h2>
+<button onclick="thongbao()">YES</button>
+<button onmouseover="target()" id="no">NO</button>
+<script>
+  let no = document.getElementById('no');
+  function thongbao() {
+    alert ('<3')
+  }
+  function target() {
+    let windowHeight=window.innerHeight;
+    let windowWidth=window.innerWidth;
+
+    let randomX = Math.floor(Math.random() * (windowWidth -100));
+    let randomY = Math.floor(Math.random() * (windowHeight -50));
+    no.style.left = randomX + 'px';
+    no.style.top = randomY + 'px';
+  }
+</script>
+</body>
+</html>
